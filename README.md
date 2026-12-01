@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 0 problems · 0 labs · 0 math · 2 intuition
+**3** solved · 0 problems · 0 labs · 0 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-01 | [solution](intuition/move-together-do-they-move-together) |
+| [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-01 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-01 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 
 ---
