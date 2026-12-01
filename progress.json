@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:07:23.846Z",
+  "generated_at": "2026-12-01T10:13:17.506Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -185,6 +185,17 @@
       "path": "math/0075-coefficient-standard-errors-t-statistics-and-p-values",
       "first_solved_at": "2026-12-01T10:07:23.947Z",
       "last_pushed_at": "2026-12-01T10:07:23.947Z"
+    },
+    "math:76": {
+      "kind": "math",
+      "id": "76",
+      "title": "RSE, $R^2$, and the F-Statistic for Overall Significance",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/76",
+      "path": "math/0076-rse-r-2-and-the-f-statistic-for-overall-significance",
+      "first_solved_at": "2026-12-01T10:13:17.663Z",
+      "last_pushed_at": "2026-12-01T10:13:17.663Z"
     }
   }
 }
