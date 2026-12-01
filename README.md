@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 0 problems · 0 labs · 4 math · 7 intuition
+**12** solved · 1 problems · 0 labs · 4 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://Anthony-Li-Anran.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-01 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 
 ## Math
 
