@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 0 problems · 0 labs · 0 math · 4 intuition
+**5** solved · 0 problems · 0 labs · 0 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-01 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-01 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-01 | [solution](intuition/fair-price-is-the-bet-worth-it) |
+| [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-01 | [solution](intuition/until-the-first-six-until-the-first-six) |
 
 ---
 
