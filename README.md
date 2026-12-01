@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**18** solved · 5 problems · 0 labs · 6 math · 7 intuition
+**19** solved · 5 problems · 1 labs · 6 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-01 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Sharpest Honest Regressor: Lowest Gaussian NLL with Input-Dependent Noise](https://www.deep-ml.com/labs/60e60050-0186-4505-ae1f-d989d39b4faf) | hard | 2026-12-01 | [solution](labs/60e60050-0186-4505-ae1f-d989d39b4faf-sharpest-honest-regressor-lowest-gaussian-nll-with-input-dependent-noise) |
 
 ## Math
 
