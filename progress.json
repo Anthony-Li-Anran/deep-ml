@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:54:25.604Z",
+  "generated_at": "2026-12-01T11:58:09.647Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -209,6 +209,19 @@
       "last_pushed_at": "2026-12-01T11:54:26.083Z",
       "language": "python",
       "lines": 42
+    },
+    "problem:1361": {
+      "kind": "problem",
+      "id": "1361",
+      "title": "RSE, R-Squared and the F-Statistic",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1361",
+      "path": "problems/1361-rse-r-squared-and-the-f-statistic",
+      "first_solved_at": "2026-12-01T11:58:10.122Z",
+      "last_pushed_at": "2026-12-01T11:58:10.122Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
