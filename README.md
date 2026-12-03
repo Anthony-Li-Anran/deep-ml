@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**29** solved · 8 problems · 1 labs · 9 math · 11 intuition
+**30** solved · 9 problems · 1 labs · 9 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Central Limit Theorem Simulation](https://www.deep-ml.com/problems/182) | medium | 2026-12-01 | [solution](problems/0182-central-limit-theorem-simulation) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-02 | [solution](problems/0009-matrix-times-matrix) |
 | [Maximum Likelihood Estimation for Gaussian Distribution](https://www.deep-ml.com/problems/337) | medium | 2026-12-01 | [solution](problems/0337-maximum-likelihood-estimation-for-gaussian-distribution) |
+| [Multiple Testing: Bonferroni, Holm and Benjamini-Hochberg](https://www.deep-ml.com/problems/1425) | medium | 2026-12-03 | [solution](problems/1425-multiple-testing-bonferroni-holm-and-benjamini-hochberg) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-01 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |

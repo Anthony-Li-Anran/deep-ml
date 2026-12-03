@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:32:57.278Z",
+  "generated_at": "2026-12-03T13:33:52.968Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -357,6 +357,19 @@
       "path": "problems/0296-calculate-statistical-power-for-experiment-design",
       "first_solved_at": "2026-12-03T13:32:58.246Z",
       "last_pushed_at": "2026-12-03T13:32:58.246Z",
+      "language": "python",
+      "lines": 46
+    },
+    "problem:1425": {
+      "kind": "problem",
+      "id": "1425",
+      "title": "Multiple Testing: Bonferroni, Holm and Benjamini-Hochberg",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1425",
+      "path": "problems/1425-multiple-testing-bonferroni-holm-and-benjamini-hochberg",
+      "first_solved_at": "2026-12-03T13:33:53.846Z",
+      "last_pushed_at": "2026-12-03T13:33:53.846Z",
       "language": "python",
       "lines": 46
     }
