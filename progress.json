@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:28:42.597Z",
+  "generated_at": "2026-12-03T13:32:57.278Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -346,6 +346,19 @@
       "last_pushed_at": "2026-12-03T13:28:43.599Z",
       "language": "python",
       "lines": 105
+    },
+    "problem:296": {
+      "kind": "problem",
+      "id": "296",
+      "title": "Calculate Statistical Power for Experiment Design",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/296",
+      "path": "problems/0296-calculate-statistical-power-for-experiment-design",
+      "first_solved_at": "2026-12-03T13:32:58.246Z",
+      "last_pushed_at": "2026-12-03T13:32:58.246Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
