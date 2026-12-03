@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:15:40.535Z",
+  "generated_at": "2026-12-03T13:28:42.597Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -333,6 +333,19 @@
       "path": "math/0085-false-discovery-rate-and-benjamini-hochberg",
       "first_solved_at": "2026-12-03T13:15:41.001Z",
       "last_pushed_at": "2026-12-03T13:15:41.001Z"
+    },
+    "problem:211": {
+      "kind": "problem",
+      "id": "211",
+      "title": "Two-Sample T-Test Implementation",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/211",
+      "path": "problems/0211-two-sample-t-test-implementation",
+      "first_solved_at": "2026-12-03T13:28:43.599Z",
+      "last_pushed_at": "2026-12-03T13:28:43.599Z",
+      "language": "python",
+      "lines": 105
     }
   }
 }
