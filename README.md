@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 6 problems · 1 labs · 6 math · 10 intuition
+**24** solved · 6 problems · 1 labs · 6 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-01 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-02 | [solution](intuition/is-it-luck-is-it-luck) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-01 | [solution](intuition/fair-price-is-the-bet-worth-it) |
+| [The worst got better](https://www.deep-ml.com/intuition/the-worst-got-better) | easy | 2026-12-03 | [solution](intuition/the-worst-got-better-the-worst-got-better) |
 | [Twenty jelly beans](https://www.deep-ml.com/intuition/twenty-jelly-beans) | easy | 2026-12-02 | [solution](intuition/twenty-jelly-beans-twenty-jelly-beans) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-01 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-01 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |

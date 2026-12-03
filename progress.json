@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:53:12.927Z",
+  "generated_at": "2026-12-03T06:53:22.788Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -287,6 +287,19 @@
       "last_pushed_at": "2026-12-02T13:53:12.315Z",
       "language": "python",
       "lines": 16
+    },
+    "intuition:the-worst-got-better": {
+      "kind": "intuition",
+      "id": "the-worst-got-better",
+      "title": "The worst got better",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/the-worst-got-better",
+      "path": "intuition/the-worst-got-better-the-worst-got-better",
+      "first_solved_at": "2026-12-03T06:53:22.792Z",
+      "last_pushed_at": "2026-12-03T06:53:22.792Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
