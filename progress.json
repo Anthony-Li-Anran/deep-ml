@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:52:05.119Z",
+  "generated_at": "2026-12-04T13:45:04.914Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -394,6 +394,19 @@
       "path": "math/0103-a-b-test-sample-size-and-minimum-detectable-effect",
       "first_solved_at": "2026-12-04T12:52:04.138Z",
       "last_pushed_at": "2026-12-04T12:52:04.138Z"
+    },
+    "problem:1455": {
+      "kind": "problem",
+      "id": "1455",
+      "title": "Sample Ratio Mismatch: A Chi-Square Check on Assignment Counts",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1455",
+      "path": "problems/1455-sample-ratio-mismatch-a-chi-square-check-on-assignment-counts",
+      "first_solved_at": "2026-12-04T13:45:04.362Z",
+      "last_pushed_at": "2026-12-04T13:45:04.362Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
