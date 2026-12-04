@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 11 problems · 1 labs · 11 math · 11 intuition
+**35** solved · 11 problems · 2 labs · 11 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Sharpest Honest Regressor: Lowest Gaussian NLL with Input-Dependent Noise](https://www.deep-ml.com/labs/60e60050-0186-4505-ae1f-d989d39b4faf) | hard | 2026-12-01 | [solution](labs/60e60050-0186-4505-ae1f-d989d39b4faf-sharpest-honest-regressor-lowest-gaussian-nll-with-input-dependent-noise) |
+| [Shortest Honest Intervals](https://www.deep-ml.com/labs/73281627-5479-466c-96e9-3203769ddc81) | hard | 2026-12-04 | [solution](labs/73281627-5479-466c-96e9-3203769ddc81-shortest-honest-intervals) |
 
 ## Math
 

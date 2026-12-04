@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:47:37.608Z",
+  "generated_at": "2026-12-04T13:51:28.873Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -420,6 +420,19 @@
       "last_pushed_at": "2026-12-04T13:47:37.072Z",
       "language": "python",
       "lines": 44
+    },
+    "lab:73281627-5479-466c-96e9-3203769ddc81": {
+      "kind": "lab",
+      "id": "73281627-5479-466c-96e9-3203769ddc81",
+      "title": "Shortest Honest Intervals",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/labs/73281627-5479-466c-96e9-3203769ddc81",
+      "path": "labs/73281627-5479-466c-96e9-3203769ddc81-shortest-honest-intervals",
+      "first_solved_at": "2026-12-04T13:51:28.469Z",
+      "last_pushed_at": "2026-12-04T13:51:28.469Z",
+      "language": "python",
+      "lines": 110
     }
   }
 }
