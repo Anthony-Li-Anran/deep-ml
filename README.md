@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**31** solved · 9 problems · 1 labs · 10 math · 11 intuition
+**32** solved · 9 problems · 1 labs · 11 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-01 | [solution](math/0019-probability-fundamentals) |
+| [A/B Test Sample Size and Minimum Detectable Effect](https://www.deep-ml.com/math-problems/103) | medium | 2026-12-04 | [solution](math/0103-a-b-test-sample-size-and-minimum-detectable-effect) |
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-01 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-01 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-01 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |

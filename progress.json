@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:09:54.698Z",
+  "generated_at": "2026-12-04T12:52:05.119Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -383,6 +383,17 @@
       "path": "math/0102-potential-outcomes-and-the-ate-under-randomization",
       "first_solved_at": "2026-12-04T08:09:54.752Z",
       "last_pushed_at": "2026-12-04T08:09:54.752Z"
+    },
+    "math:103": {
+      "kind": "math",
+      "id": "103",
+      "title": "A/B Test Sample Size and Minimum Detectable Effect",
+      "difficulty": "medium",
+      "category": "Experiments and Causal Inference",
+      "url": "https://www.deep-ml.com/math-problems/103",
+      "path": "math/0103-a-b-test-sample-size-and-minimum-detectable-effect",
+      "first_solved_at": "2026-12-04T12:52:04.138Z",
+      "last_pushed_at": "2026-12-04T12:52:04.138Z"
     }
   }
 }
