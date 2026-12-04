@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 9 problems · 1 labs · 9 math · 11 intuition
+**31** solved · 9 problems · 1 labs · 10 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -37,6 +37,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-01 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-01 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-12-01 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |
+| [Potential Outcomes and the ATE under Randomization](https://www.deep-ml.com/math-problems/102) | medium | 2026-12-04 | [solution](math/0102-potential-outcomes-and-the-ate-under-randomization) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-01 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [Type I and Type II Error, Power, and the Uniform Null](https://www.deep-ml.com/math-problems/83) | medium | 2026-12-03 | [solution](math/0083-type-i-and-type-ii-error-power-and-the-uniform-null) |

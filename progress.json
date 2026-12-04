@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:33:52.968Z",
+  "generated_at": "2026-12-04T08:09:54.698Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -372,6 +372,17 @@
       "last_pushed_at": "2026-12-03T13:33:53.846Z",
       "language": "python",
       "lines": 46
+    },
+    "math:102": {
+      "kind": "math",
+      "id": "102",
+      "title": "Potential Outcomes and the ATE under Randomization",
+      "difficulty": "medium",
+      "category": "Experiments and Causal Inference",
+      "url": "https://www.deep-ml.com/math-problems/102",
+      "path": "math/0102-potential-outcomes-and-the-ate-under-randomization",
+      "first_solved_at": "2026-12-04T08:09:54.752Z",
+      "last_pushed_at": "2026-12-04T08:09:54.752Z"
     }
   }
 }
