@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**47** solved · 15 problems · 3 labs · 16 math · 13 intuition
+**48** solved · 15 problems · 3 labs · 17 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -55,6 +55,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Kaplan-Meier Estimator and the Log-Rank Test](https://www.deep-ml.com/math-problems/99) | medium | 2026-12-05 | [solution](math/0099-the-kaplan-meier-estimator-and-the-log-rank-test) |
 | [Type I and Type II Error, Power, and the Uniform Null](https://www.deep-ml.com/math-problems/83) | medium | 2026-12-03 | [solution](math/0083-type-i-and-type-ii-error-power-and-the-uniform-null) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-05 | [solution](math/0028-bayesian-methods) |
+| [Cox Proportional Hazards and the Hazard Ratio](https://www.deep-ml.com/math-problems/100) | hard | 2026-12-05 | [solution](math/0100-cox-proportional-hazards-and-the-hazard-ratio) |
 | [False Discovery Rate and Benjamini-Hochberg](https://www.deep-ml.com/math-problems/85) | hard | 2026-12-03 | [solution](math/0085-false-discovery-rate-and-benjamini-hochberg) |
 
 ## Intuition
