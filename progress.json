@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:28:26.658Z",
+  "generated_at": "2026-12-05T08:31:23.596Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -529,6 +529,19 @@
       "path": "math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor",
       "first_solved_at": "2026-12-05T08:28:26.863Z",
       "last_pushed_at": "2026-12-05T08:28:26.863Z"
+    },
+    "problem:1748": {
+      "kind": "problem",
+      "id": "1748",
+      "title": "Beta-Binomial Posterior Predictive, Evidence and Mixture Priors",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1748",
+      "path": "problems/1748-beta-binomial-posterior-predictive-evidence-and-mixture-priors",
+      "first_solved_at": "2026-12-05T08:31:23.721Z",
+      "last_pushed_at": "2026-12-05T08:31:23.721Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
