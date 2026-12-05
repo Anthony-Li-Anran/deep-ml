@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:59:07.421Z",
+  "generated_at": "2026-12-05T08:16:01.384Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -507,6 +507,17 @@
       "last_pushed_at": "2026-12-05T07:59:07.638Z",
       "language": "python",
       "lines": 25
+    },
+    "math:386": {
+      "kind": "math",
+      "id": "386",
+      "title": "Beta-Binomial Posterior Predictive, Plug-in and the Marginal Likelihood",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/386",
+      "path": "math/0386-beta-binomial-posterior-predictive-plug-in-and-the-marginal-likelihood",
+      "first_solved_at": "2026-12-05T08:16:01.697Z",
+      "last_pushed_at": "2026-12-05T08:16:01.697Z"
     }
   }
 }
