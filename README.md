@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**50** solved · 17 problems · 3 labs · 17 math · 13 intuition
+**51** solved · 17 problems · 3 labs · 17 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -77,6 +77,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-01 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-01 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
 | [Why sums look like bells](https://www.deep-ml.com/intuition/why-sums-look-like-bells) | easy | 2026-12-01 | [solution](intuition/why-sums-look-like-bells-why-sums-look-like-bells) |
+| [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-05 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
 
