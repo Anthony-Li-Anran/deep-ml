@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 15 problems · 3 labs · 17 math · 13 intuition
+**49** solved · 16 problems · 3 labs · 17 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Beta-Binomial Posterior Predictive, Evidence and Mixture Priors](https://www.deep-ml.com/problems/1748) | medium | 2026-12-05 | [solution](problems/1748-beta-binomial-posterior-predictive-evidence-and-mixture-priors) |
 | [Calculate Statistical Power for Experiment Design](https://www.deep-ml.com/problems/296) | medium | 2026-12-03 | [solution](problems/0296-calculate-statistical-power-for-experiment-design) |
 | [Central Limit Theorem Simulation](https://www.deep-ml.com/problems/182) | medium | 2026-12-01 | [solution](problems/0182-central-limit-theorem-simulation) |
+| [Kaplan-Meier Estimator and the Log-Rank Test](https://www.deep-ml.com/problems/1422) | medium | 2026-12-05 | [solution](problems/1422-kaplan-meier-estimator-and-the-log-rank-test) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-02 | [solution](problems/0009-matrix-times-matrix) |
 | [Maximum Likelihood Estimation for Gaussian Distribution](https://www.deep-ml.com/problems/337) | medium | 2026-12-01 | [solution](problems/0337-maximum-likelihood-estimation-for-gaussian-distribution) |
 | [Multiple Testing: Bonferroni, Holm and Benjamini-Hochberg](https://www.deep-ml.com/problems/1425) | medium | 2026-12-03 | [solution](problems/1425-multiple-testing-bonferroni-holm-and-benjamini-hochberg) |

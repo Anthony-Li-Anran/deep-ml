@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:11:49.165Z",
+  "generated_at": "2026-12-05T09:15:14.117Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -590,6 +590,19 @@
       "path": "math/0100-cox-proportional-hazards-and-the-hazard-ratio",
       "first_solved_at": "2026-12-05T09:11:48.379Z",
       "last_pushed_at": "2026-12-05T09:11:48.379Z"
+    },
+    "problem:1422": {
+      "kind": "problem",
+      "id": "1422",
+      "title": "Kaplan-Meier Estimator and the Log-Rank Test",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1422",
+      "path": "problems/1422-kaplan-meier-estimator-and-the-log-rank-test",
+      "first_solved_at": "2026-12-05T09:15:14.179Z",
+      "last_pushed_at": "2026-12-05T09:15:14.179Z",
+      "language": "python",
+      "lines": 66
     }
   }
 }
