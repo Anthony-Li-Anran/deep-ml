@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 13 problems · 2 labs · 14 math · 13 intuition
+**43** solved · 13 problems · 2 labs · 15 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -39,6 +39,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-01 | [solution](math/0019-probability-fundamentals) |
 | [A/B Test Sample Size and Minimum Detectable Effect](https://www.deep-ml.com/math-problems/103) | medium | 2026-12-04 | [solution](math/0103-a-b-test-sample-size-and-minimum-detectable-effect) |
+| [Bayes Factor for a Fair Coin and the Bayesian Occam's Razor](https://www.deep-ml.com/math-problems/395) | medium | 2026-12-05 | [solution](math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-05 | [solution](math/0020-bayes-theorem) |
 | [Beta-Binomial Posterior Predictive, Plug-in and the Marginal Likelihood](https://www.deep-ml.com/math-problems/386) | medium | 2026-12-05 | [solution](math/0386-beta-binomial-posterior-predictive-plug-in-and-the-marginal-likelihood) |
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-01 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |

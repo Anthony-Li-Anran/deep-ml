@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:16:01.384Z",
+  "generated_at": "2026-12-05T08:28:26.658Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -518,6 +518,17 @@
       "path": "math/0386-beta-binomial-posterior-predictive-plug-in-and-the-marginal-likelihood",
       "first_solved_at": "2026-12-05T08:16:01.697Z",
       "last_pushed_at": "2026-12-05T08:16:01.697Z"
+    },
+    "math:395": {
+      "kind": "math",
+      "id": "395",
+      "title": "Bayes Factor for a Fair Coin and the Bayesian Occam's Razor",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/395",
+      "path": "math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor",
+      "first_solved_at": "2026-12-05T08:28:26.863Z",
+      "last_pushed_at": "2026-12-05T08:28:26.863Z"
     }
   }
 }
