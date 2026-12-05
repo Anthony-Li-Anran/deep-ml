@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**38** solved · 11 problems · 2 labs · 12 math · 13 intuition
+**39** solved · 11 problems · 2 labs · 13 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-01 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [Type I and Type II Error, Power, and the Uniform Null](https://www.deep-ml.com/math-problems/83) | medium | 2026-12-03 | [solution](math/0083-type-i-and-type-ii-error-power-and-the-uniform-null) |
+| [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-05 | [solution](math/0028-bayesian-methods) |
 | [False Discovery Rate and Benjamini-Hochberg](https://www.deep-ml.com/math-problems/85) | hard | 2026-12-03 | [solution](math/0085-false-discovery-rate-and-benjamini-hochberg) |
 
 ## Intuition

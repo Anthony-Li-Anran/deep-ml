@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:33:18.020Z",
+  "generated_at": "2026-12-05T07:43:37.433Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -470,6 +470,17 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-12-05T07:33:18.090Z",
       "last_pushed_at": "2026-12-05T07:33:18.090Z"
+    },
+    "math:28": {
+      "kind": "math",
+      "id": "28",
+      "title": "Bayesian Methods",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/28",
+      "path": "math/0028-bayesian-methods",
+      "first_solved_at": "2026-12-05T07:43:37.552Z",
+      "last_pushed_at": "2026-12-05T07:43:37.552Z"
     }
   }
 }
