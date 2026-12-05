@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:48:01.522Z",
+  "generated_at": "2026-12-05T07:59:07.421Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -494,6 +494,19 @@
       "last_pushed_at": "2026-12-05T07:48:01.561Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:213": {
+      "kind": "problem",
+      "id": "213",
+      "title": "Bayesian Inference for Beta-Binomial Model",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/213",
+      "path": "problems/0213-bayesian-inference-for-beta-binomial-model",
+      "first_solved_at": "2026-12-05T07:59:07.638Z",
+      "last_pushed_at": "2026-12-05T07:59:07.638Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
