@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:52:00.007Z",
+  "generated_at": "2026-12-05T14:00:02.803Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -666,6 +666,17 @@
       "path": "math/0040-logistic-regression-as-maximum-likelihood",
       "first_solved_at": "2026-12-05T13:51:59.702Z",
       "last_pushed_at": "2026-12-05T13:51:59.702Z"
+    },
+    "math:32": {
+      "kind": "math",
+      "id": "32",
+      "title": "Softmax and Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/32",
+      "path": "math/0032-softmax-and-cross-entropy",
+      "first_solved_at": "2026-12-05T14:00:02.367Z",
+      "last_pushed_at": "2026-12-05T14:00:02.367Z"
     }
   }
 }

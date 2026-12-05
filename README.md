@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**54** solved · 17 problems · 3 labs · 18 math · 16 intuition
+**55** solved · 17 problems · 3 labs · 19 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-05 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [Potential Outcomes and the ATE under Randomization](https://www.deep-ml.com/math-problems/102) | medium | 2026-12-04 | [solution](math/0102-potential-outcomes-and-the-ate-under-randomization) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-01 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
+| [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-05 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [The Kaplan-Meier Estimator and the Log-Rank Test](https://www.deep-ml.com/math-problems/99) | medium | 2026-12-05 | [solution](math/0099-the-kaplan-meier-estimator-and-the-log-rank-test) |
 | [Type I and Type II Error, Power, and the Uniform Null](https://www.deep-ml.com/math-problems/83) | medium | 2026-12-03 | [solution](math/0083-type-i-and-type-ii-error-power-and-the-uniform-null) |
