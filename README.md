@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**39** solved · 11 problems · 2 labs · 13 math · 13 intuition
+**40** solved · 12 problems · 2 labs · 13 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Compute Posterior Probability using Bayes' Theorem](https://www.deep-ml.com/problems/336) | easy | 2026-12-05 | [solution](problems/0336-compute-posterior-probability-using-bayes-theorem) |
 | [Sample Ratio Mismatch: A Chi-Square Check on Assignment Counts](https://www.deep-ml.com/problems/1455) | easy | 2026-12-04 | [solution](problems/1455-sample-ratio-mismatch-a-chi-square-check-on-assignment-counts) |
 | [Bayesian A/B Testing: Probability of Being Best and Expected Loss](https://www.deep-ml.com/problems/1457) | medium | 2026-12-04 | [solution](problems/1457-bayesian-a-b-testing-probability-of-being-best-and-expected-loss) |
 | [Calculate Statistical Power for Experiment Design](https://www.deep-ml.com/problems/296) | medium | 2026-12-03 | [solution](problems/0296-calculate-statistical-power-for-experiment-design) |
