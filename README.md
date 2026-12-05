@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**44** solved · 14 problems · 2 labs · 15 math · 13 intuition
+**45** solved · 15 problems · 2 labs · 15 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Compute Posterior Probability using Bayes' Theorem](https://www.deep-ml.com/problems/336) | easy | 2026-12-05 | [solution](problems/0336-compute-posterior-probability-using-bayes-theorem) |
 | [Sample Ratio Mismatch: A Chi-Square Check on Assignment Counts](https://www.deep-ml.com/problems/1455) | easy | 2026-12-04 | [solution](problems/1455-sample-ratio-mismatch-a-chi-square-check-on-assignment-counts) |
+| [Bayes Factor for a Coin and Its BIC Approximation](https://www.deep-ml.com/problems/1759) | medium | 2026-12-05 | [solution](problems/1759-bayes-factor-for-a-coin-and-its-bic-approximation) |
 | [Bayesian A/B Testing: Probability of Being Best and Expected Loss](https://www.deep-ml.com/problems/1457) | medium | 2026-12-04 | [solution](problems/1457-bayesian-a-b-testing-probability-of-being-best-and-expected-loss) |
 | [Bayesian Inference for Beta-Binomial Model](https://www.deep-ml.com/problems/213) | medium | 2026-12-05 | [solution](problems/0213-bayesian-inference-for-beta-binomial-model) |
 | [Beta-Binomial Posterior Predictive, Evidence and Mixture Priors](https://www.deep-ml.com/problems/1748) | medium | 2026-12-05 | [solution](problems/1748-beta-binomial-posterior-predictive-evidence-and-mixture-priors) |

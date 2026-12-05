@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:31:23.596Z",
+  "generated_at": "2026-12-05T08:38:19.380Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -542,6 +542,19 @@
       "last_pushed_at": "2026-12-05T08:31:23.721Z",
       "language": "python",
       "lines": 46
+    },
+    "problem:1759": {
+      "kind": "problem",
+      "id": "1759",
+      "title": "Bayes Factor for a Coin and Its BIC Approximation",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1759",
+      "path": "problems/1759-bayes-factor-for-a-coin-and-its-bic-approximation",
+      "first_solved_at": "2026-12-05T08:38:19.619Z",
+      "last_pushed_at": "2026-12-05T08:38:19.619Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
