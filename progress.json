@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:42:25.915Z",
+  "generated_at": "2026-12-05T09:07:49.122Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -568,6 +568,17 @@
       "last_pushed_at": "2026-12-05T08:42:25.822Z",
       "language": "python",
       "lines": 189
+    },
+    "math:99": {
+      "kind": "math",
+      "id": "99",
+      "title": "The Kaplan-Meier Estimator and the Log-Rank Test",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/99",
+      "path": "math/0099-the-kaplan-meier-estimator-and-the-log-rank-test",
+      "first_solved_at": "2026-12-05T09:07:49.276Z",
+      "last_pushed_at": "2026-12-05T09:07:49.276Z"
     }
   }
 }
