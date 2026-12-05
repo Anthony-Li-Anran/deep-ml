@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:38:19.380Z",
+  "generated_at": "2026-12-05T08:42:25.915Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -555,6 +555,19 @@
       "last_pushed_at": "2026-12-05T08:38:19.619Z",
       "language": "python",
       "lines": 54
+    },
+    "lab:bedc8873-60a5-4103-8d3f-7ef8ac3fa9cc": {
+      "kind": "lab",
+      "id": "bedc8873-60a5-4103-8d3f-7ef8ac3fa9cc",
+      "title": "Best Predictions from Sparse Counts",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/labs/bedc8873-60a5-4103-8d3f-7ef8ac3fa9cc",
+      "path": "labs/bedc8873-60a5-4103-8d3f-7ef8ac3fa9cc-best-predictions-from-sparse-counts",
+      "first_solved_at": "2026-12-05T08:42:25.822Z",
+      "last_pushed_at": "2026-12-05T08:42:25.822Z",
+      "language": "python",
+      "lines": 189
     }
   }
 }
