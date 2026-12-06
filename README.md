@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**61** solved · 22 problems · 4 labs · 19 math · 16 intuition
+**62** solved · 22 problems · 4 labs · 19 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Better in every hospital](https://www.deep-ml.com/intuition/better-in-every-hospital) | easy | 2026-12-02 | [solution](intuition/better-in-every-hospital-better-in-every-hospital) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-01 | [solution](intuition/move-together-do-they-move-together) |
+| [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-06 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-01 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-01 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-02 | [solution](intuition/is-it-luck-is-it-luck) |

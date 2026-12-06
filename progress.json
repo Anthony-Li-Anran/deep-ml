@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:08:57.480Z",
+  "generated_at": "2026-12-06T08:19:30.756Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -755,6 +755,19 @@
       "last_pushed_at": "2026-12-06T08:08:57.509Z",
       "language": "python",
       "lines": 33
+    },
+    "intuition:grade-a-spam-filter": {
+      "kind": "intuition",
+      "id": "grade-a-spam-filter",
+      "title": "Grade a spam filter",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/grade-a-spam-filter",
+      "path": "intuition/grade-a-spam-filter-grade-a-spam-filter",
+      "first_solved_at": "2026-12-06T08:19:30.918Z",
+      "last_pushed_at": "2026-12-06T08:19:30.918Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
