@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**57** solved · 19 problems · 3 labs · 19 math · 16 intuition
+**58** solved · 20 problems · 3 labs · 19 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Beta-Binomial Posterior Predictive, Evidence and Mixture Priors](https://www.deep-ml.com/problems/1748) | medium | 2026-12-05 | [solution](problems/1748-beta-binomial-posterior-predictive-evidence-and-mixture-priors) |
 | [Calculate Statistical Power for Experiment Design](https://www.deep-ml.com/problems/296) | medium | 2026-12-03 | [solution](problems/0296-calculate-statistical-power-for-experiment-design) |
 | [Central Limit Theorem Simulation](https://www.deep-ml.com/problems/182) | medium | 2026-12-01 | [solution](problems/0182-central-limit-theorem-simulation) |
+| [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-06 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-05 | [solution](problems/0219-derivative-of-softmax) |
 | [Kaplan-Meier Estimator and the Log-Rank Test](https://www.deep-ml.com/problems/1422) | medium | 2026-12-05 | [solution](problems/1422-kaplan-meier-estimator-and-the-log-rank-test) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-02 | [solution](problems/0009-matrix-times-matrix) |
