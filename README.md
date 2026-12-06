@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**63** solved · 22 problems · 4 labs · 19 math · 18 intuition
+**64** solved · 22 problems · 4 labs · 19 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -83,6 +83,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-05 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-05 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-05 | [solution](intuition/switch-or-stay-switch-or-stay) |
+| [The rare class gets ignored](https://www.deep-ml.com/intuition/the-rare-class) | easy | 2026-12-06 | [solution](intuition/the-rare-class-the-rare-class-gets-ignored) |
 | [The worst got better](https://www.deep-ml.com/intuition/the-worst-got-better) | easy | 2026-12-03 | [solution](intuition/the-worst-got-better-the-worst-got-better) |
 | [Twenty jelly beans](https://www.deep-ml.com/intuition/twenty-jelly-beans) | easy | 2026-12-02 | [solution](intuition/twenty-jelly-beans-twenty-jelly-beans) |
 | [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-05 | [solution](intuition/two-for-two-two-for-two) |
