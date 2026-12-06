@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**62** solved · 22 problems · 4 labs · 19 math · 17 intuition
+**63** solved · 22 problems · 4 labs · 19 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -79,6 +79,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-01 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-02 | [solution](intuition/is-it-luck-is-it-luck) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-01 | [solution](intuition/fair-price-is-the-bet-worth-it) |
+| [Pick the sick one](https://www.deep-ml.com/intuition/pick-the-sick-one) | easy | 2026-12-06 | [solution](intuition/pick-the-sick-one-pick-the-sick-one) |
 | [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-05 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-05 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-05 | [solution](intuition/switch-or-stay-switch-or-stay) |
