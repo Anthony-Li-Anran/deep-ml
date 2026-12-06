@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**58** solved · 20 problems · 3 labs · 19 math · 16 intuition
+**59** solved · 21 problems · 3 labs · 19 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Cox Proportional Hazards: Partial Likelihood, Gradient and Fit](https://www.deep-ml.com/problems/1423) | hard | 2026-12-05 | [solution](problems/1423-cox-proportional-hazards-partial-likelihood-gradient-and-fit) |
+| [Train Logistic Regression with Gradient Descent](https://www.deep-ml.com/problems/106) | hard | 2026-12-06 | [solution](problems/0106-train-logistic-regression-with-gradient-descent) |
 | [Two-Sample T-Test Implementation](https://www.deep-ml.com/problems/211) | hard | 2026-12-03 | [solution](problems/0211-two-sample-t-test-implementation) |
 
 ## Labs
