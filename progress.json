@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:46:54.543Z",
+  "generated_at": "2026-12-07T06:50:56.388Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -816,6 +816,19 @@
       "path": "math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative",
       "first_solved_at": "2026-12-06T08:46:54.835Z",
       "last_pushed_at": "2026-12-06T08:46:54.835Z"
+    },
+    "problem:276": {
+      "kind": "problem",
+      "id": "276",
+      "title": "Implement ROC Curve Calculation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/276",
+      "path": "problems/0276-implement-roc-curve-calculation",
+      "first_solved_at": "2026-12-07T06:50:56.916Z",
+      "last_pushed_at": "2026-12-07T06:50:56.916Z",
+      "language": "python",
+      "lines": 50
     }
   }
 }

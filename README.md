@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**66** solved · 22 problems · 4 labs · 21 math · 19 intuition
+**67** solved · 23 problems · 4 labs · 21 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Central Limit Theorem Simulation](https://www.deep-ml.com/problems/182) | medium | 2026-12-01 | [solution](problems/0182-central-limit-theorem-simulation) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-06 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-05 | [solution](problems/0219-derivative-of-softmax) |
+| [Implement ROC Curve Calculation](https://www.deep-ml.com/problems/276) | medium | 2026-12-07 | [solution](problems/0276-implement-roc-curve-calculation) |
 | [Kaplan-Meier Estimator and the Log-Rank Test](https://www.deep-ml.com/problems/1422) | medium | 2026-12-05 | [solution](problems/1422-kaplan-meier-estimator-and-the-log-rank-test) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-02 | [solution](problems/0009-matrix-times-matrix) |
 | [Maximum Likelihood Estimation for Gaussian Distribution](https://www.deep-ml.com/problems/337) | medium | 2026-12-01 | [solution](problems/0337-maximum-likelihood-estimation-for-gaussian-distribution) |
