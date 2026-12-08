@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:22:26.209Z",
+  "generated_at": "2026-12-08T10:33:43.515Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -855,6 +855,19 @@
       "last_pushed_at": "2026-12-07T07:22:26.804Z",
       "language": "python",
       "lines": 37
+    },
+    "lab:f357c9d3-9b96-466c-9e14-f4303e75205f": {
+      "kind": "lab",
+      "id": "f357c9d3-9b96-466c-9e14-f4303e75205f",
+      "title": "Cheapest Decisions with a Reject Option",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/labs/f357c9d3-9b96-466c-9e14-f4303e75205f",
+      "path": "labs/f357c9d3-9b96-466c-9e14-f4303e75205f-cheapest-decisions-with-a-reject-option",
+      "first_solved_at": "2026-12-08T10:33:44.185Z",
+      "last_pushed_at": "2026-12-08T10:33:44.185Z",
+      "language": "python",
+      "lines": 100
     }
   }
 }
