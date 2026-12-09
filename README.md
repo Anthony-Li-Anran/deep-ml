@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**72** solved · 25 problems · 5 labs · 21 math · 21 intuition
+**73** solved · 25 problems · 5 labs · 21 math · 22 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -97,6 +97,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-05 | [solution](intuition/two-for-two-two-for-two) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-01 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-01 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
+| [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-09 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 | [Why sums look like bells](https://www.deep-ml.com/intuition/why-sums-look-like-bells) | easy | 2026-12-01 | [solution](intuition/why-sums-look-like-bells-why-sums-look-like-bells) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-05 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
