@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:59:12.815Z",
+  "generated_at": "2026-12-09T08:18:49.862Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -881,6 +881,19 @@
       "last_pushed_at": "2026-12-09T06:59:13.722Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:two-clues": {
+      "kind": "intuition",
+      "id": "two-clues",
+      "title": "Two clues",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/two-clues",
+      "path": "intuition/two-clues-two-clues",
+      "first_solved_at": "2026-12-09T08:18:50.925Z",
+      "last_pushed_at": "2026-12-09T08:18:50.925Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
