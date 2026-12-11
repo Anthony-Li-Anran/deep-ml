@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**77** solved · 25 problems · 5 labs · 23 math · 24 intuition
+**78** solved · 25 problems · 5 labs · 24 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -66,6 +66,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-12-01 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-05 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [Multivariate Gaussians](https://www.deep-ml.com/math-problems/36) | medium | 2026-12-11 | [solution](math/0036-multivariate-gaussians) |
+| [Naive Bayes and the Conditional Independence Assumption](https://www.deep-ml.com/math-problems/106) | medium | 2026-12-11 | [solution](math/0106-naive-bayes-and-the-conditional-independence-assumption) |
 | [Potential Outcomes and the ATE under Randomization](https://www.deep-ml.com/math-problems/102) | medium | 2026-12-04 | [solution](math/0102-potential-outcomes-and-the-ate-under-randomization) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-01 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-05 | [solution](math/0032-softmax-and-cross-entropy) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:42:45.812Z",
+  "generated_at": "2026-12-11T08:49:34.402Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -955,6 +955,17 @@
       "path": "math/0091-lda-and-qda-derived-from-bayes-theorem",
       "first_solved_at": "2026-12-11T08:42:45.756Z",
       "last_pushed_at": "2026-12-11T08:42:45.756Z"
+    },
+    "math:106": {
+      "kind": "math",
+      "id": "106",
+      "title": "Naive Bayes and the Conditional Independence Assumption",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/106",
+      "path": "math/0106-naive-bayes-and-the-conditional-independence-assumption",
+      "first_solved_at": "2026-12-11T08:49:34.451Z",
+      "last_pushed_at": "2026-12-11T08:49:34.451Z"
     }
   }
 }
