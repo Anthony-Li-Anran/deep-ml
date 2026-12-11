@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:49:34.402Z",
+  "generated_at": "2026-12-11T09:05:35.976Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -966,6 +966,19 @@
       "path": "math/0106-naive-bayes-and-the-conditional-independence-assumption",
       "first_solved_at": "2026-12-11T08:49:34.451Z",
       "last_pushed_at": "2026-12-11T08:49:34.451Z"
+    },
+    "problem:140": {
+      "kind": "problem",
+      "id": "140",
+      "title": "Bernoulli Naive Bayes Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/140",
+      "path": "problems/0140-bernoulli-naive-bayes-classifier",
+      "first_solved_at": "2026-12-11T09:05:36.512Z",
+      "last_pushed_at": "2026-12-11T09:05:36.512Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }

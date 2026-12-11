@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**78** solved · 25 problems · 5 labs · 24 math · 24 intuition
+**79** solved · 26 problems · 5 labs · 24 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bayes Factor for a Coin and Its BIC Approximation](https://www.deep-ml.com/problems/1759) | medium | 2026-12-05 | [solution](problems/1759-bayes-factor-for-a-coin-and-its-bic-approximation) |
 | [Bayesian A/B Testing: Probability of Being Best and Expected Loss](https://www.deep-ml.com/problems/1457) | medium | 2026-12-04 | [solution](problems/1457-bayesian-a-b-testing-probability-of-being-best-and-expected-loss) |
 | [Bayesian Inference for Beta-Binomial Model](https://www.deep-ml.com/problems/213) | medium | 2026-12-05 | [solution](problems/0213-bayesian-inference-for-beta-binomial-model) |
+| [Bernoulli Naive Bayes Classifier](https://www.deep-ml.com/problems/140) | medium | 2026-12-11 | [solution](problems/0140-bernoulli-naive-bayes-classifier) |
 | [Beta-Binomial Posterior Predictive, Evidence and Mixture Priors](https://www.deep-ml.com/problems/1748) | medium | 2026-12-05 | [solution](problems/1748-beta-binomial-posterior-predictive-evidence-and-mixture-priors) |
 | [Calculate AUC (Area Under ROC Curve)](https://www.deep-ml.com/problems/277) | medium | 2026-12-07 | [solution](problems/0277-calculate-auc-area-under-roc-curve) |
 | [Calculate Expected Calibration Error (ECE)](https://www.deep-ml.com/problems/260) | medium | 2026-12-07 | [solution](problems/0260-calculate-expected-calibration-error-ece) |
