@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:26:52.871Z",
+  "generated_at": "2026-12-11T08:20:44.839Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -907,6 +907,19 @@
       "last_pushed_at": "2026-12-09T08:26:53.605Z",
       "language": "python",
       "lines": 14
+    },
+    "intuition:everyone-is-far-away": {
+      "kind": "intuition",
+      "id": "everyone-is-far-away",
+      "title": "Everyone is far away",
+      "difficulty": "easy",
+      "category": "Classic machine learning",
+      "url": "https://www.deep-ml.com/intuition/everyone-is-far-away",
+      "path": "intuition/everyone-is-far-away-everyone-is-far-away",
+      "first_solved_at": "2026-12-11T08:20:45.295Z",
+      "last_pushed_at": "2026-12-11T08:20:45.295Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
