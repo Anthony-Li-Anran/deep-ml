@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:32:48.028Z",
+  "generated_at": "2026-12-11T08:42:45.812Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -944,6 +944,17 @@
       "path": "math/0036-multivariate-gaussians",
       "first_solved_at": "2026-12-11T08:32:47.460Z",
       "last_pushed_at": "2026-12-11T08:32:47.460Z"
+    },
+    "math:91": {
+      "kind": "math",
+      "id": "91",
+      "title": "LDA and QDA Derived from Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/91",
+      "path": "math/0091-lda-and-qda-derived-from-bayes-theorem",
+      "first_solved_at": "2026-12-11T08:42:45.756Z",
+      "last_pushed_at": "2026-12-11T08:42:45.756Z"
     }
   }
 }
