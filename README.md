@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 26 problems · 5 labs · 24 math · 24 intuition
+**80** solved · 27 problems · 5 labs · 24 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Central Limit Theorem Simulation](https://www.deep-ml.com/problems/182) | medium | 2026-12-01 | [solution](problems/0182-central-limit-theorem-simulation) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-06 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-05 | [solution](problems/0219-derivative-of-softmax) |
+| [Gaussian Naive Bayes Classifier](https://www.deep-ml.com/problems/261) | medium | 2026-12-11 | [solution](problems/0261-gaussian-naive-bayes-classifier) |
 | [Implement ROC Curve Calculation](https://www.deep-ml.com/problems/276) | medium | 2026-12-07 | [solution](problems/0276-implement-roc-curve-calculation) |
 | [Kaplan-Meier Estimator and the Log-Rank Test](https://www.deep-ml.com/problems/1422) | medium | 2026-12-05 | [solution](problems/1422-kaplan-meier-estimator-and-the-log-rank-test) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-02 | [solution](problems/0009-matrix-times-matrix) |
