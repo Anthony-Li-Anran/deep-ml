@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**74** solved · 25 problems · 5 labs · 21 math · 23 intuition
+**75** solved · 25 problems · 5 labs · 21 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -79,6 +79,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Better in every hospital](https://www.deep-ml.com/intuition/better-in-every-hospital) | easy | 2026-12-02 | [solution](intuition/better-in-every-hospital-better-in-every-hospital) |
+| [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-11 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-01 | [solution](intuition/move-together-do-they-move-together) |
 | [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-11 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
 | [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-06 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
