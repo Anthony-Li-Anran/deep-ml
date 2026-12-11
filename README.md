@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**80** solved · 27 problems · 5 labs · 24 math · 24 intuition
+**81** solved · 28 problems · 5 labs · 24 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gaussian Naive Bayes Classifier](https://www.deep-ml.com/problems/261) | medium | 2026-12-11 | [solution](problems/0261-gaussian-naive-bayes-classifier) |
 | [Implement ROC Curve Calculation](https://www.deep-ml.com/problems/276) | medium | 2026-12-07 | [solution](problems/0276-implement-roc-curve-calculation) |
 | [Kaplan-Meier Estimator and the Log-Rank Test](https://www.deep-ml.com/problems/1422) | medium | 2026-12-05 | [solution](problems/1422-kaplan-meier-estimator-and-the-log-rank-test) |
+| [Linear Discriminant Analysis (LDA) Binary Classifier](https://www.deep-ml.com/problems/798) | medium | 2026-12-11 | [solution](problems/0798-linear-discriminant-analysis-lda-binary-classifier) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-02 | [solution](problems/0009-matrix-times-matrix) |
 | [Maximum Likelihood Estimation for Gaussian Distribution](https://www.deep-ml.com/problems/337) | medium | 2026-12-01 | [solution](problems/0337-maximum-likelihood-estimation-for-gaussian-distribution) |
 | [Multiple Testing: Bonferroni, Holm and Benjamini-Hochberg](https://www.deep-ml.com/problems/1425) | medium | 2026-12-03 | [solution](problems/1425-multiple-testing-bonferroni-holm-and-benjamini-hochberg) |
