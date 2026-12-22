@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**82** solved · 29 problems · 5 labs · 24 math · 24 intuition
+**83** solved · 29 problems · 5 labs · 24 math · 25 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -104,6 +104,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Twenty jelly beans](https://www.deep-ml.com/intuition/twenty-jelly-beans) | easy | 2026-12-02 | [solution](intuition/twenty-jelly-beans-twenty-jelly-beans) |
 | [Two clues](https://www.deep-ml.com/intuition/two-clues) | easy | 2026-12-09 | [solution](intuition/two-clues-two-clues) |
 | [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-05 | [solution](intuition/two-for-two-two-for-two) |
+| [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-22 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-01 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-01 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-09 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
