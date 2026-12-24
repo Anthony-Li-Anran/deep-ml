@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:52:54.617Z",
+  "generated_at": "2026-12-24T17:57:42.494Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -1042,6 +1042,17 @@
       "path": "math/0361-conditioning-a-bivariate-gaussian-slice-shrink-and-the-schur-complement",
       "first_solved_at": "2026-12-24T17:52:54.950Z",
       "last_pushed_at": "2026-12-24T17:52:54.950Z"
+    },
+    "math:363": {
+      "kind": "math",
+      "id": "363",
+      "title": "Sensor Fusion: Inverse-Covariance Weighting of Two 2D Sensors",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/363",
+      "path": "math/0363-sensor-fusion-inverse-covariance-weighting-of-two-2d-sensors",
+      "first_solved_at": "2026-12-24T17:57:42.901Z",
+      "last_pushed_at": "2026-12-24T17:57:42.901Z"
     }
   }
 }
