@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**86** solved · 30 problems · 5 labs · 26 math · 25 intuition
+**87** solved · 31 problems · 5 labs · 26 math · 25 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -37,6 +37,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multiple Testing: Bonferroni, Holm and Benjamini-Hochberg](https://www.deep-ml.com/problems/1425) | medium | 2026-12-03 | [solution](problems/1425-multiple-testing-bonferroni-holm-and-benjamini-hochberg) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-01 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
+| [Bayes Rule for Linear Gaussian Systems: Posterior and Evidence](https://www.deep-ml.com/problems/1727) | hard | 2026-12-25 | [solution](problems/1727-bayes-rule-for-linear-gaussian-systems-posterior-and-evidence) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Cox Proportional Hazards: Partial Likelihood, Gradient and Fit](https://www.deep-ml.com/problems/1423) | hard | 2026-12-05 | [solution](problems/1423-cox-proportional-hazards-partial-likelihood-gradient-and-fit) |
 | [Train Logistic Regression with Gradient Descent](https://www.deep-ml.com/problems/106) | hard | 2026-12-06 | [solution](problems/0106-train-logistic-regression-with-gradient-descent) |

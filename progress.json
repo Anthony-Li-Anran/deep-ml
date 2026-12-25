@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:10:01.794Z",
+  "generated_at": "2026-12-25T07:14:02.655Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -1066,6 +1066,19 @@
       "last_pushed_at": "2026-12-25T07:10:01.666Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:1727": {
+      "kind": "problem",
+      "id": "1727",
+      "title": "Bayes Rule for Linear Gaussian Systems: Posterior and Evidence",
+      "difficulty": "hard",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1727",
+      "path": "problems/1727-bayes-rule-for-linear-gaussian-systems-posterior-and-evidence",
+      "first_solved_at": "2026-12-25T07:14:02.484Z",
+      "last_pushed_at": "2026-12-25T07:14:02.484Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
