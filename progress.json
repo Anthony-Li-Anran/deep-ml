@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:14:02.655Z",
+  "generated_at": "2026-12-25T07:21:52.826Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -1079,6 +1079,19 @@
       "last_pushed_at": "2026-12-25T07:14:02.484Z",
       "language": "python",
       "lines": 48
+    },
+    "lab:7b904dda-f086-4701-a521-938ad5228f97": {
+      "kind": "lab",
+      "id": "7b904dda-f086-4701-a521-938ad5228f97",
+      "title": "Best Imputer with Honest Uncertainty",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/labs/7b904dda-f086-4701-a521-938ad5228f97",
+      "path": "labs/7b904dda-f086-4701-a521-938ad5228f97-best-imputer-with-honest-uncertainty",
+      "first_solved_at": "2026-12-25T07:21:52.837Z",
+      "last_pushed_at": "2026-12-25T07:21:52.837Z",
+      "language": "python",
+      "lines": 102
     }
   }
 }
