@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:57:42.494Z",
+  "generated_at": "2026-12-25T07:10:01.794Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -1053,6 +1053,19 @@
       "path": "math/0363-sensor-fusion-inverse-covariance-weighting-of-two-2d-sensors",
       "first_solved_at": "2026-12-24T17:57:42.901Z",
       "last_pushed_at": "2026-12-24T17:57:42.901Z"
+    },
+    "problem:1725": {
+      "kind": "problem",
+      "id": "1725",
+      "title": "Gaussian Conditioning in Moment and Precision Form",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1725",
+      "path": "problems/1725-gaussian-conditioning-in-moment-and-precision-form",
+      "first_solved_at": "2026-12-25T07:10:01.666Z",
+      "last_pushed_at": "2026-12-25T07:10:01.666Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }

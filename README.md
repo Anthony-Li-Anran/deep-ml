@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**85** solved · 29 problems · 5 labs · 26 math · 25 intuition
+**86** solved · 30 problems · 5 labs · 26 math · 25 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Central Limit Theorem Simulation](https://www.deep-ml.com/problems/182) | medium | 2026-12-01 | [solution](problems/0182-central-limit-theorem-simulation) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-06 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-05 | [solution](problems/0219-derivative-of-softmax) |
+| [Gaussian Conditioning in Moment and Precision Form](https://www.deep-ml.com/problems/1725) | medium | 2026-12-25 | [solution](problems/1725-gaussian-conditioning-in-moment-and-precision-form) |
 | [Gaussian Naive Bayes Classifier](https://www.deep-ml.com/problems/261) | medium | 2026-12-11 | [solution](problems/0261-gaussian-naive-bayes-classifier) |
 | [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | medium | 2026-12-13 | [solution](problems/0173-implement-k-nearest-neighbors) |
 | [Implement ROC Curve Calculation](https://www.deep-ml.com/problems/276) | medium | 2026-12-07 | [solution](problems/0276-implement-roc-curve-calculation) |
