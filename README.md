@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**90** solved · 31 problems · 6 labs · 26 math · 27 intuition
+**91** solved · 31 problems · 6 labs · 27 math · 27 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -69,6 +69,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-01 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-01 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Conditioning a Bivariate Gaussian: Slice, Shrink and the Schur Complement](https://www.deep-ml.com/math-problems/361) | medium | 2026-12-24 | [solution](math/0361-conditioning-a-bivariate-gaussian-slice-shrink-and-the-schur-complement) |
+| [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-26 | [solution](math/0024-information-theory-entropy) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-01 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [LDA and QDA Derived from Bayes' Theorem](https://www.deep-ml.com/math-problems/91) | medium | 2026-12-11 | [solution](math/0091-lda-and-qda-derived-from-bayes-theorem) |
 | [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-12-01 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |
