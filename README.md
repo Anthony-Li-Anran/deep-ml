@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**89** solved · 31 problems · 6 labs · 26 math · 26 intuition
+**90** solved · 31 problems · 6 labs · 26 math · 27 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -90,6 +90,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Best question to ask](https://www.deep-ml.com/intuition/best-question) | easy | 2026-12-26 | [solution](intuition/best-question-best-question-to-ask) |
 | [Better in every hospital](https://www.deep-ml.com/intuition/better-in-every-hospital) | easy | 2026-12-02 | [solution](intuition/better-in-every-hospital-better-in-every-hospital) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-11 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-01 | [solution](intuition/move-together-do-they-move-together) |
