@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:18:55.722Z",
+  "generated_at": "2026-12-26T10:23:00.255Z",
   "items": {
     "intuition:fair-price": {
       "kind": "intuition",
@@ -1129,6 +1129,17 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-12-26T10:18:57.311Z",
       "last_pushed_at": "2026-12-26T10:18:57.311Z"
+    },
+    "math:112": {
+      "kind": "math",
+      "id": "112",
+      "title": "Regression Trees and Recursive Binary Splitting",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/112",
+      "path": "math/0112-regression-trees-and-recursive-binary-splitting",
+      "first_solved_at": "2026-12-26T10:23:01.897Z",
+      "last_pushed_at": "2026-12-26T10:23:01.897Z"
     }
   }
 }

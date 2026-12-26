@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**91** solved · 31 problems · 6 labs · 27 math · 27 intuition
+**92** solved · 31 problems · 6 labs · 28 math · 27 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -77,6 +77,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multivariate Gaussians](https://www.deep-ml.com/math-problems/36) | medium | 2026-12-11 | [solution](math/0036-multivariate-gaussians) |
 | [Naive Bayes and the Conditional Independence Assumption](https://www.deep-ml.com/math-problems/106) | medium | 2026-12-11 | [solution](math/0106-naive-bayes-and-the-conditional-independence-assumption) |
 | [Potential Outcomes and the ATE under Randomization](https://www.deep-ml.com/math-problems/102) | medium | 2026-12-04 | [solution](math/0102-potential-outcomes-and-the-ate-under-randomization) |
+| [Regression Trees and Recursive Binary Splitting](https://www.deep-ml.com/math-problems/112) | medium | 2026-12-26 | [solution](math/0112-regression-trees-and-recursive-binary-splitting) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-01 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
 | [Sensor Fusion: Inverse-Covariance Weighting of Two 2D Sensors](https://www.deep-ml.com/math-problems/363) | medium | 2026-12-24 | [solution](math/0363-sensor-fusion-inverse-covariance-weighting-of-two-2d-sensors) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-05 | [solution](math/0032-softmax-and-cross-entropy) |
